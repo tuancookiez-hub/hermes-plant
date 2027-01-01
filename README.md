@@ -1,5 +1,7 @@
 # Hermes Plant
 
+[![License: MIT](https://img.shields.io/github/license/tuancookiez-hub/hermes-plant)](LICENSE) [![Top language](https://img.shields.io/github/languages/top/tuancookiez-hub/hermes-plant)](https://github.com/tuancookiez-hub/hermes-plant) [![Hermes plugin](https://img.shields.io/badge/Hermes%20Agent-plugin-7C3AED)](https://github.com/NousResearch/hermes-agent) [![Last commit](https://img.shields.io/github/last-commit/tuancookiez-hub/hermes-plant)](https://github.com/tuancookiez-hub/hermes-plant/commits/main)
+
 A calm little garden for Hermes Desktop. It sits above the app like the Hermes pet, takes no layout space, and grows in real time.
 
 ![Four species: leafy plant, fern, cactus and little tree](docs/images/species.png)
